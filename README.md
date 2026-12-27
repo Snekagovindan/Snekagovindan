@@ -1,6 +1,6 @@
 # Hi, I'm Sneka G 👋
 
-**Data Analyst | Python, SQL, Power BI | Machine Learning & NLP**
+**Data Analyst | Aspiring Data Scientist | Python, SQL, Power BI | Machine Learning & NLP**
 
 Data Analyst | Python, SQL, Power BI, ML | B.E. CSE | Salem, India | Open to work
 
