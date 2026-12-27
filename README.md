@@ -28,7 +28,7 @@ I build data projects that solve real business problems. My family runs an M-San
 ### [SandOps AI — Digital Report System for M-Sand & P-Sand Business](https://github.com/Snekagovindan/sandops-ai)
 Built for my family's own real-world sand distribution business. Staff maintained handwritten daily reports; this system converts report photos into a searchable digital report using Python, SQL, Deep Learning OCR, Machine Learning and NLP. Search by date, time and vehicle number; view units taken, amount paid and pending. Processed 111 vehicle entries from 4 sample reports.
 
-### [Retail Sales Analysis — Python & SQL](https://github.com/Snekagovindan/retail-sales-analysis-python-sql)
+### [Retail Sales Analysis — Python & SQL](https://github.com/Snekagovindan/retail-sales-analysis)
 Analysed 3,000 sample retail orders using SQL and Python (Pandas, Matplotlib). Found Electronics as the top category with 36.5% of ₹66.5 lakh revenue, with data cleaning, KPIs, charts and business insights.
 
 ### [Power BI Sales Dashboard](https://github.com/Snekagovindan/power-bi-sales-dashboard)
