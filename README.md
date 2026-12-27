@@ -1,12 +1,12 @@
 # Hi, I'm Sneka G 👋
 
-**Data Analyst | Aspiring Data Scientist | Python, SQL, Power BI | Machine Learning & NLP**
+**Data Analyst | Aspiring Data Scientist | Python, SQL, Power BI**
 
 Data Analyst | Python, SQL, Power BI, ML | B.E. CSE | Salem, India | Open to work
 
 📍 Salem, Tamil Nadu, India · 💼 Data Annotator at Info G Innovative Solutions · 🎓 B.E. Computer Science and Engineering (2019–2023)
 
-I build data projects that solve real business problems. My family runs an M-Sand and P-Sand distribution business in Salem, and I am building digital systems to replace manual handwritten reports with searchable data, dashboards and AI.
+I am learning data analysis by building small projects. My family runs an M-Sand and P-Sand business in Salem, so my main project is for our own daily report work.
 
 ## 🛠️ Skills
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -19,20 +19,17 @@ I build data projects that solve real business problems. My family runs an M-San
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-**Data Science:** Machine Learning · NLP · EDA · Data Cleaning · Data Visualisation
+**Data work:** Data Cleaning · EDA · Data Visualisation · Reporting
 
-**Currently learning (in progress):** LLMs · Generative AI · Agentic AI
+**Currently learning (in progress):** Machine Learning · NLP · LLMs · Generative AI
 
 ## 🚀 Featured Projects
 
-### [SandOps AI — Digital Report System for M-Sand & P-Sand Business](https://github.com/Snekagovindan/sandops-ai)
-Built for my family's own real-world sand distribution business. Staff maintained handwritten daily reports; this system converts report photos into a searchable digital report using Python, SQL, Deep Learning OCR, Machine Learning and NLP. Search by date, time and vehicle number; view units taken, amount paid and pending. Processed 111 vehicle entries from 4 sample reports.
+### [SandOps — Digital Daily Reports for Our Sand Business](https://github.com/Snekagovindan/sandops-ai)
+My family runs an M-Sand and P-Sand business in Salem. Daily sales are written by hand in a notebook. I made a small Python and SQLite web app where the report photo is uploaded, rows are entered manually in a review table, and then I can search by date, time or vehicle number. It also shows paid and pending entries. The sample has 111 entries from 4 report days, with vehicle numbers partly hidden and dummy amounts for privacy.
 
 ### [Retail Sales Analysis — Python & SQL](https://github.com/Snekagovindan/retail-sales-analysis)
-Analysed 3,000 sample retail orders using SQL and Python (Pandas, Matplotlib). Found Electronics as the top category with 36.5% of ₹66.5 lakh revenue, with data cleaning, KPIs, charts and business insights.
-
-### [Power BI Sales Dashboard](https://github.com/Snekagovindan/power-bi-sales-dashboard)
-Interactive sales dashboard design with DAX measures, data model and dashboard preview built from 3,000 sample retail orders: revenue, orders, average order value, returns, category/city/payment analysis with slicers.
+I used a sample of 3,000 invoices from the public UCI Online Retail dataset (real UK gift shop data). I cleaned the data in Python, wrote SQL queries and made charts. In the sample, UK customers gave 85.7% of revenue and November 2011 was the best month.
 
 ## 💼 Experience
 - **Data Annotator** — Info G Innovative Solutions, Salem (Nov 2026 – Present)
