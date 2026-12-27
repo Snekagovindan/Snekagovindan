@@ -1,6 +1,8 @@
 # Hi, I'm Sneka G 👋
 
-**Aspiring Data Scientist | Python, SQL, Power BI | Machine Learning, NLP & LLMs**
+**Data Analyst | Python, SQL, Power BI | Machine Learning & NLP**
+
+Data Analyst | Python, SQL, Power BI, ML | B.E. CSE | Salem, India | Open to work
 
 📍 Salem, Tamil Nadu, India · 💼 Data Annotator at Info G Innovative Solutions · 🎓 B.E. Computer Science and Engineering (2019–2023)
 
@@ -17,15 +19,20 @@ I build data projects that solve real business problems. My family runs an M-San
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-**Data Science:** Machine Learning · NLP · LLMs · Generative AI · EDA · Data Cleaning · Data Visualisation
+**Data Science:** Machine Learning · NLP · EDA · Data Cleaning · Data Visualisation
+
+**Currently learning (in progress):** LLMs · Generative AI · Agentic AI
 
 ## 🚀 Featured Projects
 
 ### [SandOps AI — Digital Report System for M-Sand & P-Sand Business](https://github.com/Snekagovindan/sandops-ai)
 Built for my family's own real-world sand distribution business. Staff maintained handwritten daily reports; this system converts report photos into a searchable digital report using Python, SQL, Deep Learning OCR, Machine Learning and NLP. Search by date, time and vehicle number; view units taken, amount paid and pending. Processed 111 vehicle entries from 4 sample reports.
 
-### [Retail Sales Analysis — Python & SQL](https://github.com/Snekagovindan/retail-sales-analysis)
+### [Retail Sales Analysis — Python & SQL](https://github.com/Snekagovindan/retail-sales-analysis-python-sql)
 Analysed 3,000 sample retail orders using SQL and Python (Pandas, Matplotlib). Found Electronics as the top category with 36.5% of ₹66.5 lakh revenue, with data cleaning, KPIs, charts and business insights.
+
+### [Power BI Sales Dashboard](https://github.com/Snekagovindan/power-bi-sales-dashboard)
+Interactive sales dashboard design with DAX measures, data model and dashboard preview built from 3,000 sample retail orders: revenue, orders, average order value, returns, category/city/payment analysis with slicers.
 
 ## 💼 Experience
 - **Data Annotator** — Info G Innovative Solutions, Salem (Nov 2026 – Present)
@@ -33,11 +40,13 @@ Analysed 3,000 sample retail orders using SQL and Python (Pandas, Matplotlib). F
 
 ## 🎓 Education & Training
 - B.E. Computer Science and Engineering, Vivekananda College of Technology for Women (2019–2023), CGPA 8.2/10
-- Advanced Data Science, Generative AI & Agentic AI Program, ProITbridge
+- Advanced Data Science, Generative AI & Agentic AI Program, ProITbridge — **In progress**
 - AI–Machine Learning Engineer Certificate, Reliance Foundation
 
 ## 📫 Connect with me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sneka-g-514aa8235)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@snekag73)
 
-⭐ Open to full-time Data Scientist / Data Analyst opportunities — remote in India, onsite/hybrid in Tamil Nadu or Bengaluru.
+📧 snekagovindhasamy@gmail.com · 📄 [Resume](https://github.com/Snekagovindan/Snekagovindan/blob/main/Sneka-G-Resume.pdf)
+
+⭐ Open to full-time Data Analyst / Data Scientist roles and internships — remote in India, onsite/hybrid in Tamil Nadu or Bengaluru.
